@@ -1,62 +1,62 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T05:00:06.992Z",
+    "generated_at": "2026-11-29T06:00:06.713Z",
     "bucket": "hour",
     "window_days": 90,
     "range": {
-      "start": "2026-08-31T05:00:06.992Z",
-      "end": "2026-11-29T05:00:06.992Z"
+      "start": "2026-08-31T06:00:06.713Z",
+      "end": "2026-11-29T06:00:06.713Z"
     }
   },
   "overview": {
     "last_24h": {
       "events.subscriptions.by_event": 1392,
       "events.subscriptions.snapshot": 216,
-      "external.fetch": 34056,
-      "notifyme.trigger": 12,
+      "external.fetch": 34060,
       "scheduler.run": 33894,
-      "command.invoked": 41,
-      "command.latency": 41,
+      "command.invoked": 58,
+      "command.latency": 58,
       "welcome.dm": 2,
+      "notifyme.trigger": 10,
       "rarity.refresh": 33765,
       "leaderboard.refresh": 1,
-      "rpg.fetch": 15,
-      "promo.refresh": 2
+      "rpg.fetch": 19,
+      "promo.refresh": 4
     },
     "last_7d": {
       "events.subscriptions.by_event": 9744,
       "events.subscriptions.snapshot": 1512,
-      "external.fetch": 238564,
+      "external.fetch": 238568,
       "scheduler.run": 237411,
-      "command.invoked": 316,
-      "command.latency": 316,
+      "command.invoked": 333,
+      "command.latency": 333,
       "notifyme.trigger": 278,
-      "rpg.fetch": 85,
+      "rpg.fetch": 89,
       "rarity.refresh": 236479,
       "leaderboard.refresh": 7,
       "welcome.dm": 7,
-      "promo.refresh": 2
+      "promo.refresh": 4
     },
     "top_commands_24h": [
       {
         "cmd": "!calc",
-        "count": 8
+        "count": 12
       },
       {
         "cmd": "!advent",
-        "count": 8
+        "count": 12
       },
       {
         "cmd": "!ft",
-        "count": 6
+        "count": 7
       },
       {
         "cmd": "!r",
         "count": 6
       },
       {
-        "cmd": "!lf",
-        "count": 4
+        "cmd": "!claim",
+        "count": 6
       }
     ],
     "top_errors_24h": [
@@ -84,38 +84,20 @@
           "type": "slash"
         },
         "count": 2
+      },
+      {
+        "metric": "command.invoked",
+        "tags": {
+          "cmd": "!claim",
+          "status": "error",
+          "type": "bang"
+        },
+        "count": 1
       }
     ]
   },
   "timeseries": {
     "command.invoked": [
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 1,
-        "tags": {
-          "cmd": "!ft",
-          "status": "ok",
-          "type": "bang"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 1,
-        "tags": {
-          "cmd": "!lf",
-          "status": "ok",
-          "type": "bang"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 1,
-        "tags": {
-          "cmd": "!calc",
-          "status": "ok",
-          "type": "bang"
-        }
-      },
       {
         "ts": "2026-08-31T07:00:00.000Z",
         "count": 2,
@@ -15217,36 +15199,63 @@
           "status": "ok",
           "type": "bang"
         }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "cmd": "!ft",
+          "status": "ok",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "cmd": "!id",
+          "status": "ok",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 4,
+        "tags": {
+          "cmd": "!calc",
+          "status": "ok",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "cmd": "!claim",
+          "status": "ok",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "cmd": "!claim",
+          "status": "error",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 4,
+        "tags": {
+          "cmd": "!advent",
+          "status": "ok",
+          "type": "bang"
+        }
       }
     ],
     "command.latency": [
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 1,
-        "tags": {
-          "bucket": "lt3000",
-          "cmd": "!calc",
-          "type": "bang"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 1,
-        "tags": {
-          "bucket": "lt500",
-          "cmd": "!lf",
-          "type": "bang"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 1,
-        "tags": {
-          "bucket": "lt1000",
-          "cmd": "!ft",
-          "type": "bang"
-        }
-      },
       {
         "ts": "2026-08-31T07:00:00.000Z",
         "count": 2,
@@ -34542,87 +34551,100 @@
           "cmd": "!r",
           "type": "bang"
         }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 3,
+        "tags": {
+          "bucket": "lt500",
+          "cmd": "!advent",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "bucket": "lt500",
+          "cmd": "!id",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "bucket": "lt1000",
+          "cmd": "!advent",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "bucket": "lt500",
+          "cmd": "!claim",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "bucket": "lt1000",
+          "cmd": "!ft",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "bucket": "gte3000",
+          "cmd": "!id",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "bucket": "lt250",
+          "cmd": "!claim",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "bucket": "lt500",
+          "cmd": "!calc",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 3,
+        "tags": {
+          "bucket": "lt1000",
+          "cmd": "!id",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "bucket": "lt1000",
+          "cmd": "!calc",
+          "type": "bang"
+        }
       }
     ],
     "events.subscriptions.by_event": [
       {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "deerling"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "event_id": "halloween"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "event_id": "valentines"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "weekly_promo"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "event_id": "easter"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "team_rocket"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 7,
-        "tags": {
-          "event_id": "august_golden_day"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "cherubi"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "scatterbug"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 2,
-        "tags": {
-          "event_id": "discord_announcements"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "event_id": "winter_golden_day"
-        }
-      },
-      {
         "ts": "2026-08-31T07:00:00.000Z",
         "count": 5,
         "tags": {
@@ -200860,6 +200882,83 @@
       },
       {
         "ts": "2026-11-29T05:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "event_id": "winter_golden_day"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "deerling"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "event_id": "halloween"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "event_id": "valentines"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "weekly_promo"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "event_id": "easter"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "team_rocket"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 7,
+        "tags": {
+          "event_id": "august_golden_day"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "cherubi"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "scatterbug"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "event_id": "discord_announcements"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
         "count": 6,
         "tags": {
           "event_id": "winter_golden_day"
@@ -200868,20 +200967,6 @@
     ],
     "events.subscriptions.snapshot": [
       {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 7,
-        "tags": {
-          "type": "users_with_any"
-        }
-      },
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 2,
-        "tags": {
-          "type": "users_with_all"
-        }
-      },
-      {
         "ts": "2026-08-31T07:00:00.000Z",
         "count": 7,
         "tags": {
@@ -231102,6 +231187,20 @@
       },
       {
         "ts": "2026-11-29T05:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
+        "count": 7,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-11-29T06:00:00.000Z",
         "count": 2,
         "tags": {
           "type": "users_with_all"
@@ -231109,14 +231208,6 @@
       }
     ],
     "external.fetch": [
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 12,
-        "tags": {
-          "source": "threadwatch",
-          "status": "error"
-        }
-      },
       {
         "ts": "2026-08-31T07:00:00.000Z",
         "count": 12,
@@ -253951,7 +254042,15 @@
       },
       {
         "ts": "2026-11-29T05:00:00.000Z",
-        "count": 6,
+        "count": 12,
+        "tags": {
+          "source": "threadwatch",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 10,
         "tags": {
           "source": "rpg",
           "status": "ok"
@@ -253959,14 +254058,6 @@
       }
     ],
     "scheduler.run": [
-      {
-        "ts": "2026-08-31T06:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "name": "threadwatch",
-          "status": "ok"
-        }
-      },
       {
         "ts": "2026-08-31T07:00:00.000Z",
         "count": 6,
@@ -273209,6 +273300,14 @@
       },
       {
         "ts": "2026-11-29T05:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "name": "threadwatch",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
         "count": 1,
         "tags": {
           "name": "radio_tower_event",
@@ -282695,7 +282794,7 @@
       },
       {
         "ts": "2026-11-29T05:00:00.000Z",
-        "count": 3,
+        "count": 5,
         "tags": {
           "method": "POST",
           "status": "ok"
@@ -282703,7 +282802,7 @@
       },
       {
         "ts": "2026-11-29T05:00:00.000Z",
-        "count": 3,
+        "count": 5,
         "tags": {
           "method": "GET",
           "status": "ok"
@@ -286836,6 +286935,22 @@
         "tags": {
           "reason": "event",
           "status": "stale"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "reason": "event",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-11-29T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "reason": "scheduled",
+          "status": "ok"
         }
       },
       {
