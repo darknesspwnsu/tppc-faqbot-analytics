@@ -1,37 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T14:00:07.190Z",
+    "generated_at": "2026-11-30T15:00:07.099Z",
     "bucket": "hour",
     "window_days": 90,
     "range": {
-      "start": "2026-09-01T14:00:07.190Z",
-      "end": "2026-11-30T14:00:07.190Z"
+      "start": "2026-09-01T15:00:07.099Z",
+      "end": "2026-11-30T15:00:07.099Z"
     }
   },
   "overview": {
     "last_24h": {
-      "command.invoked": 71,
-      "command.latency": 71,
+      "command.invoked": 70,
+      "command.latency": 70,
       "events.subscriptions.by_event": 1392,
       "events.subscriptions.snapshot": 216,
-      "external.fetch": 592,
-      "scheduler.run": 433,
-      "welcome.dm": 4,
-      "notifyme.trigger": 34,
-      "rpg.fetch": 10,
-      "rarity.refresh": 305
+      "external.fetch": 35217,
+      "scheduler.run": 35057,
+      "welcome.dm": 3,
+      "notifyme.trigger": 35,
+      "rpg.fetch": 12,
+      "rarity.refresh": 34929,
+      "leaderboard.refresh": 1
     },
     "last_7d": {
-      "command.invoked": 356,
-      "command.latency": 356,
       "events.subscriptions.by_event": 9744,
       "events.subscriptions.snapshot": 1512,
-      "external.fetch": 207471,
-      "scheduler.run": 206322,
-      "notifyme.trigger": 276,
-      "rpg.fetch": 80,
-      "rarity.refresh": 205390,
-      "leaderboard.refresh": 6,
+      "external.fetch": 242096,
+      "scheduler.run": 240946,
+      "command.invoked": 355,
+      "command.latency": 355,
+      "notifyme.trigger": 277,
+      "rpg.fetch": 82,
+      "rarity.refresh": 240014,
+      "leaderboard.refresh": 7,
       "welcome.dm": 11,
       "promo.refresh": 4
     },
@@ -45,12 +46,12 @@
         "count": 12
       },
       {
-        "cmd": "verifyme",
+        "cmd": "!id",
         "count": 11
       },
       {
-        "cmd": "!id",
-        "count": 11
+        "cmd": "verifyme",
+        "count": 10
       },
       {
         "cmd": "!roll",
@@ -64,7 +65,7 @@
           "name": "RARITY",
           "status": "error"
         },
-        "count": 294
+        "count": 34918
       },
       {
         "metric": "external.fetch",
@@ -96,15 +97,6 @@
   },
   "timeseries": {
     "command.invoked": [
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 1,
-        "tags": {
-          "cmd": "!ft",
-          "status": "ok",
-          "type": "bang"
-        }
-      },
       {
         "ts": "2026-09-01T16:00:00.000Z",
         "count": 1,
@@ -15470,15 +15462,6 @@
       }
     ],
     "command.latency": [
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 1,
-        "tags": {
-          "bucket": "lt1000",
-          "cmd": "!ft",
-          "type": "bang"
-        }
-      },
       {
         "ts": "2026-09-01T16:00:00.000Z",
         "count": 1,
@@ -35147,83 +35130,6 @@
     ],
     "events.subscriptions.by_event": [
       {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "deerling"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "event_id": "halloween"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "event_id": "valentines"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "weekly_promo"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "event_id": "easter"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "team_rocket"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 7,
-        "tags": {
-          "event_id": "august_golden_day"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "cherubi"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 5,
-        "tags": {
-          "event_id": "scatterbug"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 2,
-        "tags": {
-          "event_id": "discord_announcements"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "event_id": "winter_golden_day"
-        }
-      },
-      {
         "ts": "2026-09-01T16:00:00.000Z",
         "count": 5,
         "tags": {
@@ -201461,6 +201367,83 @@
       },
       {
         "ts": "2026-11-30T14:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "event_id": "winter_golden_day"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "deerling"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "event_id": "halloween"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "event_id": "valentines"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "weekly_promo"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "event_id": "easter"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "team_rocket"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 7,
+        "tags": {
+          "event_id": "august_golden_day"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "cherubi"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "event_id": "scatterbug"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "event_id": "discord_announcements"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
         "count": 6,
         "tags": {
           "event_id": "winter_golden_day"
@@ -201469,20 +201452,6 @@
     ],
     "events.subscriptions.snapshot": [
       {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 7,
-        "tags": {
-          "type": "users_with_any"
-        }
-      },
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 2,
-        "tags": {
-          "type": "users_with_all"
-        }
-      },
-      {
         "ts": "2026-09-01T16:00:00.000Z",
         "count": 7,
         "tags": {
@@ -231703,6 +231672,20 @@
       },
       {
         "ts": "2026-11-30T14:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
+        "count": 7,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-11-30T15:00:00.000Z",
         "count": 2,
         "tags": {
           "type": "users_with_all"
@@ -231710,14 +231693,6 @@
       }
     ],
     "external.fetch": [
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 12,
-        "tags": {
-          "source": "threadwatch",
-          "status": "error"
-        }
-      },
       {
         "ts": "2026-09-01T16:00:00.000Z",
         "count": 12,
@@ -254544,22 +254519,30 @@
       },
       {
         "ts": "2026-11-30T14:00:00.000Z",
-        "count": 295,
+        "count": 34918,
         "tags": {
           "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-11-30T14:00:00.000Z",
+        "count": 12,
+        "tags": {
+          "source": "threadwatch",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-11-30T14:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "source": "rpg",
           "status": "ok"
         }
       }
     ],
     "scheduler.run": [
-      {
-        "ts": "2026-09-01T15:00:00.000Z",
-        "count": 6,
-        "tags": {
-          "name": "threadwatch",
-          "status": "ok"
-        }
-      },
       {
         "ts": "2026-09-01T16:00:00.000Z",
         "count": 6,
@@ -273794,7 +273777,15 @@
       },
       {
         "ts": "2026-11-30T14:00:00.000Z",
-        "count": 294,
+        "count": 6,
+        "tags": {
+          "name": "threadwatch",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-11-30T14:00:00.000Z",
+        "count": 34918,
         "tags": {
           "name": "RARITY",
           "status": "error"
@@ -276920,6 +276911,13 @@
       {
         "ts": "2026-11-30T13:00:00.000Z",
         "count": 3,
+        "tags": {
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-11-30T14:00:00.000Z",
+        "count": 1,
         "tags": {
           "status": "ok"
         }
@@ -283437,6 +283435,22 @@
           "method": "GET",
           "status": "ok"
         }
+      },
+      {
+        "ts": "2026-11-30T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "method": "POST",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-11-30T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "method": "GET",
+          "status": "ok"
+        }
       }
     ],
     "rarity.refresh": [
@@ -285650,7 +285664,7 @@
       },
       {
         "ts": "2026-11-30T14:00:00.000Z",
-        "count": 294,
+        "count": 34918,
         "tags": {
           "kind": "main",
           "status": "ok"
@@ -286388,6 +286402,14 @@
       },
       {
         "ts": "2026-11-29T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "kind": "training",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-11-30T14:00:00.000Z",
         "count": 1,
         "tags": {
           "kind": "training",
