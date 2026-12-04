@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T06:09:03.668Z",
+    "generated_at": "2026-12-04T12:09:03.928Z",
     "bucket": "hour",
     "window_days": 90,
     "range": {
-      "start": "2026-09-05T06:09:03.668Z",
-      "end": "2026-12-04T06:09:03.668Z"
+      "start": "2026-09-05T12:09:03.928Z",
+      "end": "2026-12-04T12:09:03.928Z"
     }
   },
   "overview": {
     "last_24h": {
-      "command.invoked": 43,
-      "command.latency": 43,
       "events.subscriptions.snapshot": 0,
-      "external.fetch": 114,
-      "promo.refresh": 15,
-      "rarity.refresh": 42,
-      "rpg.fetch": 72,
-      "scheduler.run": 49,
+      "external.fetch": 46,
+      "promo.refresh": 5,
+      "rarity.refresh": 14,
+      "rpg.fetch": 32,
+      "scheduler.run": 19,
+      "command.invoked": 18,
+      "command.latency": 18,
       "leaderboard.refresh": 3
     },
     "last_7d": {
@@ -28,29 +28,25 @@
       "rarity.refresh": 46,
       "rpg.fetch": 93,
       "scheduler.run": 57,
-      "command.invoked": 43,
-      "command.latency": 43
+      "command.invoked": 51,
+      "command.latency": 51
     },
     "top_commands_24h": [
       {
-        "cmd": "coshop:",
-        "count": 9
-      },
-      {
         "cmd": "!trivia",
-        "count": 8
-      },
-      {
-        "cmd": "!shopadmin",
-        "count": 4
+        "count": 10
       },
       {
         "cmd": "trivia:answer:",
-        "count": 4
+        "count": 6
       },
       {
-        "cmd": "shop",
-        "count": 3
+        "cmd": "!loot",
+        "count": 1
+      },
+      {
+        "cmd": "!dondend",
+        "count": 1
       }
     ],
     "top_errors_24h": []
@@ -430,6 +426,90 @@
       },
       {
         "ts": "2026-12-04T05:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T06:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T06:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T07:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T07:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T08:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T08:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T09:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T09:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T10:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T10:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T11:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T11:00:00.000Z",
         "count": 0,
         "tags": {
           "type": "users_with_all"
@@ -1710,6 +1790,33 @@
           "status": "ok",
           "type": "bang"
         }
+      },
+      {
+        "ts": "2026-12-04T07:00:00.000Z",
+        "count": 4,
+        "tags": {
+          "cmd": "!trivia",
+          "status": "ok",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-12-04T07:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "cmd": "!dondend",
+          "status": "ok",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-12-04T07:00:00.000Z",
+        "count": 3,
+        "tags": {
+          "cmd": "trivia:answer:",
+          "status": "ok",
+          "type": "component"
+        }
       }
     ],
     "command.latency": [
@@ -1954,6 +2061,33 @@
           "bucket": "lt1000",
           "cmd": "!loot",
           "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-12-04T07:00:00.000Z",
+        "count": 4,
+        "tags": {
+          "bucket": "lt500",
+          "cmd": "!trivia",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-12-04T07:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "bucket": "lt500",
+          "cmd": "!dondend",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-12-04T07:00:00.000Z",
+        "count": 3,
+        "tags": {
+          "bucket": "lt500",
+          "cmd": "trivia:answer:",
+          "type": "component"
         }
       }
     ]
