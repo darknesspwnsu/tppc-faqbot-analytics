@@ -1,55 +1,69 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T12:09:03.928Z",
+    "generated_at": "2026-12-05T07:01:43.656Z",
     "bucket": "hour",
     "window_days": 90,
     "range": {
-      "start": "2026-09-05T12:09:03.928Z",
-      "end": "2026-12-04T12:09:03.928Z"
+      "start": "2026-09-06T07:01:43.656Z",
+      "end": "2026-12-05T07:01:43.656Z"
     }
   },
   "overview": {
     "last_24h": {
       "events.subscriptions.snapshot": 0,
-      "external.fetch": 46,
-      "promo.refresh": 5,
-      "rarity.refresh": 14,
-      "rpg.fetch": 32,
-      "scheduler.run": 19,
-      "command.invoked": 18,
-      "command.latency": 18,
-      "leaderboard.refresh": 3
+      "external.fetch": 15,
+      "rarity.refresh": 12,
+      "leaderboard.refresh": 1,
+      "rpg.fetch": 3,
+      "scheduler.run": 3
     },
     "last_7d": {
       "events.subscriptions.snapshot": 0,
-      "external.fetch": 139,
-      "leaderboard.refresh": 5,
+      "external.fetch": 154,
+      "leaderboard.refresh": 6,
       "promo.refresh": 17,
-      "rarity.refresh": 46,
-      "rpg.fetch": 93,
-      "scheduler.run": 57,
+      "rarity.refresh": 58,
+      "rpg.fetch": 96,
+      "scheduler.run": 60,
       "command.invoked": 51,
       "command.latency": 51
     },
-    "top_commands_24h": [
+    "top_commands_24h": [],
+    "top_errors_24h": [
       {
-        "cmd": "!trivia",
-        "count": 10
-      },
-      {
-        "cmd": "trivia:answer:",
-        "count": 6
-      },
-      {
-        "cmd": "!loot",
+        "metric": "scheduler.run",
+        "tags": {
+          "name": "RARITY",
+          "reason": "stale_data",
+          "status": "error"
+        },
         "count": 1
       },
       {
-        "cmd": "!dondend",
+        "metric": "external.fetch",
+        "tags": {
+          "source": "rpg",
+          "status": "error"
+        },
+        "count": 1
+      },
+      {
+        "metric": "rpg.fetch",
+        "tags": {
+          "method": "POST",
+          "status": "error"
+        },
+        "count": 1
+      },
+      {
+        "metric": "scheduler.run",
+        "tags": {
+          "name": "radio_tower_event",
+          "status": "error"
+        },
         "count": 1
       }
-    ],
-    "top_errors_24h": []
+    ]
   },
   "timeseries": {
     "events.subscriptions.snapshot": [
@@ -514,6 +528,258 @@
         "tags": {
           "type": "users_with_all"
         }
+      },
+      {
+        "ts": "2026-12-04T12:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T12:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T13:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T13:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T14:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T14:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T15:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T15:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T16:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T16:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T18:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T18:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T19:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T19:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T20:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T20:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T21:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T21:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T22:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T22:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-04T23:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-04T23:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-05T00:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-05T00:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-05T01:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-05T01:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-05T02:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-05T02:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-05T03:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-05T03:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-05T04:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-05T04:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-05T05:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-05T05:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-05T06:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-05T06:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
       }
     ],
     "external.fetch": [
@@ -796,6 +1062,46 @@
           "source": "rpg",
           "status": "ok"
         }
+      },
+      {
+        "ts": "2026-12-04T12:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-04T13:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-04T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-04T14:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "source": "rpg",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-05T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "source": "rpg",
+          "status": "error"
+        }
       }
     ],
     "leaderboard.refresh": [
@@ -833,6 +1139,14 @@
       },
       {
         "ts": "2026-12-03T16:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "kind": "training",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-04T14:00:00.000Z",
         "count": 1,
         "tags": {
           "kind": "training",
@@ -1082,6 +1396,30 @@
           "kind": "main",
           "status": "ok"
         }
+      },
+      {
+        "ts": "2026-12-04T12:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "kind": "main",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-04T13:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "kind": "main",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-04T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "kind": "main",
+          "status": "ok"
+        }
       }
     ],
     "rpg.fetch": [
@@ -1323,6 +1661,30 @@
         "tags": {
           "method": "GET",
           "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-04T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "method": "POST",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-04T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "method": "GET",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-05T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "method": "POST",
+          "status": "error"
         }
       }
     ],
@@ -1589,6 +1951,31 @@
         "tags": {
           "name": "radio_tower_event",
           "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-04T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "name": "RARITY",
+          "reason": "stale_data",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-05T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "name": "rpg_events",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-05T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "name": "radio_tower_event",
+          "status": "error"
         }
       }
     ],
