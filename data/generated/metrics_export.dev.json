@@ -1,32 +1,32 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T00:00:00.932Z",
+    "generated_at": "2026-12-16T06:00:00.801Z",
     "bucket": "hour",
     "window_days": 90,
     "range": {
-      "start": "2026-09-17T00:00:00.932Z",
-      "end": "2026-12-16T00:00:00.932Z"
+      "start": "2026-09-17T06:00:00.801Z",
+      "end": "2026-12-16T06:00:00.801Z"
     }
   },
   "overview": {
     "last_24h": {
       "events.subscriptions.snapshot": 0,
-      "external.fetch": 80,
-      "rpg.fetch": 9,
-      "scheduler.run": 73,
-      "rarity.refresh": 71,
-      "leaderboard.refresh": 1
+      "external.fetch": 116,
+      "rarity.refresh": 107,
+      "scheduler.run": 109,
+      "leaderboard.refresh": 1,
+      "rpg.fetch": 9
     },
     "last_7d": {
       "command.invoked": 73,
       "command.latency": 73,
       "events.subscriptions.snapshot": 0,
-      "external.fetch": 246,
+      "external.fetch": 289,
       "leaderboard.refresh": 17,
       "promo.refresh": 17,
-      "rarity.refresh": 102,
-      "rpg.fetch": 144,
-      "scheduler.run": 128
+      "rarity.refresh": 138,
+      "rpg.fetch": 151,
+      "scheduler.run": 166
     },
     "top_commands_24h": [],
     "top_errors_24h": [
@@ -37,7 +37,34 @@
           "reason": "stale_data",
           "status": "error"
         },
-        "count": 71
+        "count": 106
+      },
+      {
+        "metric": "external.fetch",
+        "tags": {
+          "error_code": "TIMEOUT",
+          "host": "www.tppcrpg.net",
+          "source": "rarity",
+          "status": "error"
+        },
+        "count": 1
+      },
+      {
+        "metric": "rarity.refresh",
+        "tags": {
+          "kind": "main",
+          "status": "error"
+        },
+        "count": 1
+      },
+      {
+        "metric": "scheduler.run",
+        "tags": {
+          "name": "RARITY",
+          "reason": "fetch_failed",
+          "status": "error"
+        },
+        "count": 1
       }
     ]
   },
@@ -2676,6 +2703,90 @@
         "tags": {
           "type": "users_with_all"
         }
+      },
+      {
+        "ts": "2026-12-16T01:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-16T01:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-16T02:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-16T02:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-16T03:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-16T03:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-16T04:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-16T04:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-16T05:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-16T05:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-16T06:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-16T06:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
       }
     ],
     "external.fetch": [
@@ -3190,6 +3301,80 @@
           "source": "rarity",
           "status": "ok"
         }
+      },
+      {
+        "ts": "2026-12-16T00:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T01:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T01:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "error_code": "TIMEOUT",
+          "host": "www.tppcrpg.net",
+          "source": "rarity",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T02:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T03:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T04:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T04:00:00.000Z",
+        "count": 4,
+        "tags": {
+          "source": "rpg",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T05:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T05:00:00.000Z",
+        "count": 3,
+        "tags": {
+          "source": "rpg",
+          "status": "ok"
+        }
       }
     ],
     "promo.refresh": [
@@ -3618,6 +3803,62 @@
           "kind": "main",
           "status": "stale"
         }
+      },
+      {
+        "ts": "2026-12-16T00:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "kind": "main",
+          "status": "stale"
+        }
+      },
+      {
+        "ts": "2026-12-16T01:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "kind": "main",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T01:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "kind": "main",
+          "status": "stale"
+        }
+      },
+      {
+        "ts": "2026-12-16T02:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "kind": "main",
+          "status": "stale"
+        }
+      },
+      {
+        "ts": "2026-12-16T03:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "kind": "main",
+          "status": "stale"
+        }
+      },
+      {
+        "ts": "2026-12-16T04:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "kind": "main",
+          "status": "stale"
+        }
+      },
+      {
+        "ts": "2026-12-16T05:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "kind": "main",
+          "status": "stale"
+        }
       }
     ],
     "rpg.fetch": [
@@ -4000,6 +4241,38 @@
       {
         "ts": "2026-12-15T14:00:00.000Z",
         "count": 1,
+        "tags": {
+          "method": "GET",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T04:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "method": "POST",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T04:00:00.000Z",
+        "count": 3,
+        "tags": {
+          "method": "GET",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T05:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "method": "POST",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-16T05:00:00.000Z",
+        "count": 2,
         "tags": {
           "method": "GET",
           "status": "ok"
@@ -4449,6 +4722,77 @@
           "name": "RARITY",
           "reason": "stale_data",
           "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T00:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "name": "RARITY",
+          "reason": "stale_data",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T01:00:00.000Z",
+        "count": 5,
+        "tags": {
+          "name": "RARITY",
+          "reason": "stale_data",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T01:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "name": "RARITY",
+          "reason": "fetch_failed",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T02:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "name": "RARITY",
+          "reason": "stale_data",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T03:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "name": "RARITY",
+          "reason": "stale_data",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T04:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "name": "RARITY",
+          "reason": "stale_data",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T05:00:00.000Z",
+        "count": 6,
+        "tags": {
+          "name": "RARITY",
+          "reason": "stale_data",
+          "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-16T05:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "name": "radio_tower_event",
+          "status": "ok"
         }
       }
     ],
