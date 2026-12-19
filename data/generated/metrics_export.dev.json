@@ -1,34 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T06:00:00.413Z",
+    "generated_at": "2026-12-19T12:00:00.348Z",
     "bucket": "hour",
     "window_days": 90,
     "range": {
-      "start": "2026-09-20T06:00:00.413Z",
-      "end": "2026-12-19T06:00:00.413Z"
+      "start": "2026-09-20T12:00:00.348Z",
+      "end": "2026-12-19T12:00:00.348Z"
     }
   },
   "overview": {
     "last_24h": {
       "events.subscriptions.snapshot": 0,
-      "external.fetch": 10,
-      "rarity.refresh": 1,
-      "scheduler.run": 5,
+      "external.fetch": 9,
       "leaderboard.refresh": 1,
-      "rpg.fetch": 9
+      "rpg.fetch": 9,
+      "scheduler.run": 4,
+      "command.invoked": 2,
+      "command.latency": 2
     },
     "last_7d": {
       "events.subscriptions.snapshot": 0,
-      "external.fetch": 329,
-      "rarity.refresh": 172,
-      "scheduler.run": 202,
+      "external.fetch": 328,
       "leaderboard.refresh": 18,
       "rpg.fetch": 157,
-      "command.invoked": 70,
-      "command.latency": 70,
-      "promo.refresh": 15
+      "command.invoked": 72,
+      "command.latency": 72,
+      "promo.refresh": 15,
+      "rarity.refresh": 171,
+      "scheduler.run": 201
     },
-    "top_commands_24h": [],
+    "top_commands_24h": [
+      {
+        "cmd": "!auction",
+        "count": 2
+      }
+    ],
     "top_errors_24h": []
   },
   "timeseries": {
@@ -418,6 +424,15 @@
           "cmd": "calc_help:",
           "status": "ok",
           "type": "component"
+        }
+      },
+      {
+        "ts": "2026-12-19T08:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "cmd": "!auction",
+          "status": "ok",
+          "type": "bang"
         }
       }
     ],
@@ -1094,6 +1109,24 @@
         "tags": {
           "bucket": "lt1000",
           "cmd": "!calc",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-12-19T08:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "bucket": "lt3000",
+          "cmd": "!auction",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-12-19T08:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "bucket": "lt500",
+          "cmd": "!auction",
           "type": "bang"
         }
       }
@@ -3740,6 +3773,90 @@
       },
       {
         "ts": "2026-12-19T05:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-19T06:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-19T06:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-19T07:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-19T07:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-19T08:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-19T08:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-19T09:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-19T09:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-19T10:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-19T10:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-19T11:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-19T11:00:00.000Z",
         "count": 0,
         "tags": {
           "type": "users_with_all"
