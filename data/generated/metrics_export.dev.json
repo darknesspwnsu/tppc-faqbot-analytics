@@ -1,36 +1,36 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T06:00:01.233Z",
+    "generated_at": "2026-12-27T12:00:01.584Z",
     "bucket": "hour",
     "window_days": 90,
     "range": {
-      "start": "2026-09-28T06:00:01.233Z",
-      "end": "2026-12-27T06:00:01.233Z"
+      "start": "2026-09-28T12:00:01.584Z",
+      "end": "2026-12-27T12:00:01.584Z"
     }
   },
   "overview": {
     "last_24h": {
       "events.subscriptions.snapshot": 0,
       "external.fetch": 101,
-      "rarity.refresh": 1,
-      "scheduler.run": 3,
       "leaderboard.refresh": 90,
       "rpg.fetch": 100,
-      "command.invoked": 2,
-      "command.latency": 2,
+      "command.invoked": 10,
+      "command.latency": 10,
       "notifyme.list": 1,
       "remindme.list": 1,
-      "promo.refresh": 2
+      "scheduler.run": 2,
+      "promo.refresh": 2,
+      "rarity.refresh": 1
     },
     "last_7d": {
-      "command.invoked": 219,
-      "command.latency": 219,
       "events.subscriptions.snapshot": 0,
-      "external.fetch": 362,
-      "rarity.refresh": 40,
-      "rpg.fetch": 322,
-      "scheduler.run": 1492,
+      "external.fetch": 358,
       "leaderboard.refresh": 189,
+      "rpg.fetch": 320,
+      "scheduler.run": 1488,
+      "rarity.refresh": 38,
+      "command.invoked": 225,
+      "command.latency": 225,
       "events.subscriptions.list": 1,
       "notifyme.list": 1,
       "remindme.list": 1,
@@ -38,11 +38,19 @@
     },
     "top_commands_24h": [
       {
+        "cmd": "!l4",
+        "count": 7
+      },
+      {
         "cmd": "notifyme",
         "count": 1
       },
       {
         "cmd": "remindme",
+        "count": 1
+      },
+      {
+        "cmd": "!rarity4reload",
         "count": 1
       }
     ],
@@ -822,6 +830,24 @@
           "cmd": "remindme",
           "status": "ok",
           "type": "slash"
+        }
+      },
+      {
+        "ts": "2026-12-27T09:00:00.000Z",
+        "count": 7,
+        "tags": {
+          "cmd": "!l4",
+          "status": "ok",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-12-27T09:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "cmd": "!rarity4reload",
+          "status": "ok",
+          "type": "bang"
         }
       }
     ],
@@ -2120,6 +2146,24 @@
           "bucket": "lt500",
           "cmd": "notifyme",
           "type": "slash"
+        }
+      },
+      {
+        "ts": "2026-12-27T09:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "bucket": "lt1000",
+          "cmd": "!rarity4reload",
+          "type": "bang"
+        }
+      },
+      {
+        "ts": "2026-12-27T09:00:00.000Z",
+        "count": 7,
+        "tags": {
+          "bucket": "lt500",
+          "cmd": "!l4",
+          "type": "bang"
         }
       }
     ],
@@ -7471,6 +7515,90 @@
         "tags": {
           "type": "users_with_all"
         }
+      },
+      {
+        "ts": "2026-12-27T07:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-27T07:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-27T08:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-27T08:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-27T09:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-27T09:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-27T10:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-27T10:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-27T11:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-27T11:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-27T12:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-27T12:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
       }
     ],
     "external.fetch": [
@@ -8851,6 +8979,14 @@
           "source": "rpg",
           "status": "ok"
         }
+      },
+      {
+        "ts": "2026-12-27T09:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "source": "rarity4",
+          "status": "ok"
+        }
       }
     ],
     "promo.refresh": [
@@ -9677,6 +9813,14 @@
         "count": 1,
         "tags": {
           "kind": "main",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-27T09:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "kind": "l4",
           "status": "ok"
         }
       }
