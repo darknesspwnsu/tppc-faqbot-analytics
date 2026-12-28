@@ -1,32 +1,34 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T12:00:02.149Z",
+    "generated_at": "2026-12-28T18:00:01.390Z",
     "bucket": "hour",
     "window_days": 90,
     "range": {
-      "start": "2026-09-29T12:00:02.149Z",
-      "end": "2026-12-28T12:00:02.149Z"
+      "start": "2026-09-29T18:00:01.390Z",
+      "end": "2026-12-28T18:00:01.390Z"
     }
   },
   "overview": {
     "last_24h": {
       "events.subscriptions.snapshot": 0,
-      "external.fetch": 96,
-      "leaderboard.refresh": 90,
-      "rpg.fetch": 96,
+      "external.fetch": 67,
+      "leaderboard.refresh": 61,
+      "rpg.fetch": 66,
       "command.invoked": 1,
-      "command.latency": 1
+      "command.latency": 1,
+      "rarity.refresh": 1,
+      "scheduler.run": 1
     },
     "last_7d": {
       "events.subscriptions.snapshot": 0,
-      "scheduler.run": 1005,
-      "external.fetch": 445,
-      "leaderboard.refresh": 278,
-      "rpg.fetch": 407,
+      "scheduler.run": 646,
+      "external.fetch": 447,
+      "rpg.fetch": 408,
       "command.invoked": 226,
       "command.latency": 226,
-      "rarity.refresh": 38,
+      "rarity.refresh": 39,
       "events.subscriptions.list": 1,
+      "leaderboard.refresh": 278,
       "notifyme.list": 1,
       "remindme.list": 1,
       "promo.refresh": 2
@@ -44,7 +46,7 @@
           "kind": "training",
           "status": "error"
         },
-        "count": 90
+        "count": 60
       }
     ]
   },
@@ -7936,6 +7938,90 @@
         "tags": {
           "type": "users_with_all"
         }
+      },
+      {
+        "ts": "2026-12-28T13:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-28T13:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-28T14:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-28T14:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-28T15:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-28T15:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-28T16:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-28T16:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-28T17:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-28T17:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
+      },
+      {
+        "ts": "2026-12-28T18:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_any"
+        }
+      },
+      {
+        "ts": "2026-12-28T18:00:00.000Z",
+        "count": 0,
+        "tags": {
+          "type": "users_with_all"
+        }
       }
     ],
     "external.fetch": [
@@ -9452,6 +9538,22 @@
           "source": "rpg",
           "status": "ok"
         }
+      },
+      {
+        "ts": "2026-12-28T12:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "source": "rarity",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-28T14:00:00.000Z",
+        "count": 3,
+        "tags": {
+          "source": "rpg",
+          "status": "ok"
+        }
       }
     ],
     "promo.refresh": [
@@ -10291,6 +10393,14 @@
       },
       {
         "ts": "2026-12-27T12:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "kind": "main",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-28T12:00:00.000Z",
         "count": 1,
         "tags": {
           "kind": "main",
@@ -11642,6 +11752,22 @@
           "method": "GET",
           "status": "ok"
         }
+      },
+      {
+        "ts": "2026-12-28T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "method": "POST",
+          "status": "ok"
+        }
+      },
+      {
+        "ts": "2026-12-28T14:00:00.000Z",
+        "count": 2,
+        "tags": {
+          "method": "GET",
+          "status": "ok"
+        }
       }
     ],
     "scheduler.run": [
@@ -12813,6 +12939,14 @@
           "name": "RARITY",
           "status": "ok"
         }
+      },
+      {
+        "ts": "2026-12-28T12:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "name": "RARITY",
+          "status": "ok"
+        }
       }
     ],
     "leaderboard.refresh": [
@@ -13366,6 +13500,14 @@
         "tags": {
           "kind": "training",
           "status": "error"
+        }
+      },
+      {
+        "ts": "2026-12-28T14:00:00.000Z",
+        "count": 1,
+        "tags": {
+          "kind": "training",
+          "status": "ok"
         }
       }
     ],
